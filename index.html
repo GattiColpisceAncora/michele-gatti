@@ -9,6 +9,31 @@ html.light [style*="color:#a1a1aa"],html.light [style*="color: rgb(161, 161, 170
 html.light [style*="color:#3b82f6"],html.light [style*="color: rgb(59, 130, 246)"]{color:#1d4ed8!important}
 html.light [style*="color:#d4d4d8"],html.light [style*="color: rgb(212, 212, 216)"]{color:#3f3f46!important}
 html.light .modal [style*="color:#fafafa"],html.light .modal [style*="color: rgb(250, 250, 250)"]{color:#18181b!important}
+
+/* ── Every student on stage (redesign) ── */
+.phil-proof{padding:30px 30px 26px}
+.pp-head h3{font-size:1.35rem;font-weight:800;color:#fbbf24;letter-spacing:-0.01em;margin:0 0 6px}
+.pp-head p{font-size:1rem;color:#e4e4e7;line-height:1.6;margin:0;max-width:62ch}
+.phil-proof-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px;align-items:stretch}
+.pp-card{display:flex;flex-direction:column;gap:8px;padding:18px 18px 20px;border-radius:14px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.08);border-top:3px solid var(--a);min-width:0}
+.pp-place{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pp-place svg{width:16px;height:16px;flex:none;fill:none;stroke:var(--a);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pp-place b{font-size:1.02rem;font-weight:700;color:#fafafa}
+.pp-place i{margin-left:auto;font-style:normal;font-size:0.75rem;font-weight:700;letter-spacing:0.06em;color:var(--a);padding:3px 9px;border-radius:100px;background:color-mix(in srgb,var(--a) 12%,transparent);border:1px solid color-mix(in srgb,var(--a) 30%,transparent);white-space:nowrap}
+.pp-school{font-size:0.75rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#a1a1aa}
+.pp-card p{font-size:0.95rem;color:#d4d4d8;line-height:1.65;margin:0}
+.phil-proof-foot{margin-top:22px;padding-top:18px;border-top:1px solid rgba(251,191,36,0.18);text-align:center;font-size:1rem;color:#e4e4e7;font-style:italic}
+@media(max-width:900px){.phil-proof-grid{grid-template-columns:1fr}.phil-proof{padding:22px 18px}}
+html.light .pp-head h3{color:#b45309}
+html.light .pp-head p{color:#27272a}
+html.light .pp-card{background:#fff;border-color:rgba(0,0,0,0.08);border-top-color:var(--a);box-shadow:0 1px 3px rgba(0,0,0,0.05)}
+html.light .pp-card[style*="#fbbf24"]{--a:#b45309!important}
+html.light .pp-card[style*="#60a5fa"]{--a:#1d4ed8!important}
+html.light .pp-card[style*="#34d399"]{--a:#047857!important}
+html.light .pp-place b{color:#18181b}
+html.light .pp-school{color:#52525b}
+html.light .pp-card p{color:#27272a}
+html.light .phil-proof-foot{color:#27272a;border-top-color:rgba(180,83,9,0.25)}
 </style></head><body><script>(function(){var t=null;try{t=localStorage.getItem('mg-theme')}catch(e){}if(t==='light')document.documentElement.classList.add('light')})();</script>
 
 <title>Michele Gatti – Head of Music</title>
@@ -1094,11 +1119,11 @@ Get in Touch
 <div class="phil-pillar reveal stagger-3"><span>03</span><h3>Perform with purpose</h3><p>Concerts, assemblies and showcases give students a real audience and a goal, and let families and the whole school community share in their progress.</p></div>
 </div>
 <div class="phil-proof reveal">
-<div class="phil-proof-head"><strong>Every student on stage.</strong> Beginners, intermediate and advanced players perform together, each with a part written for their level.</div>
+<div class="pp-head"><h3>Every student on stage</h3><p>Beginners, intermediate and advanced players perform together, each with a part written for their level.</p></div>
 <div class="phil-proof-grid">
-<div><span>Bangkok · 2026</span><p>Christmas Show at SPGSI: every student took part, in a show shaped around their abilities. The CCAs follow the same model and welcome every student.</p></div>
-<div><span>Shanghai · 2024–2026</span><p>School ceremonies and showcases at SUIS: every student in my department performed.</p></div>
-<div><span>Guangzhou · 2021–2023</span><p>Ceremonies and school events: every student in my classes and ensembles took part.</p></div>
+<div class="pp-card" style="--a:#fbbf24"><div class="pp-place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><b>Bangkok</b><i>2026</i></div><div class="pp-school">SPGSI</div><p>Christmas Show: every student took part, in a show shaped around their abilities. The CCAs follow the same model and welcome every student.</p></div>
+<div class="pp-card" style="--a:#60a5fa"><div class="pp-place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><b>Shanghai</b><i>2024–2026</i></div><div class="pp-school">SUIS</div><p>School ceremonies and showcases: every student in my department performed.</p></div>
+<div class="pp-card" style="--a:#34d399"><div class="pp-place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><b>Guangzhou</b><i>2021–2023</i></div><div class="pp-school">ASJ &amp; SCNU</div><p>Ceremonies and school events: every student in my classes and ensembles took part.</p></div>
 </div>
 <p class="phil-proof-foot">Music brings the school together as one community and gives its values a voice.</p>
 </div>
